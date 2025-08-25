@@ -1,13 +1,20 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
-import App from './components/App'
-import './styles/index.scss'
+import App from './App'
+import Algorithms from './pages/Algorithms'
+import './assets/styles/index.scss'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 const container = document.getElementById('root')!
 const root = createRoot(container)
 
 root.render(
   <React.StrictMode>
-    <App />
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<App />} />
+        <Route path="/algorithms" element={<Algorithms />} />
+      </Routes>
+    </BrowserRouter>
   </React.StrictMode>
 )

@@ -1,0 +1,46 @@
+/* Styles for the Algorithms playground page */
+
+.alg-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.alg-page__container {
+  display: flex;
+  gap: 16px;
+}
+
+.alg-page__editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.alg-page textarea {
+  background: rgba(255,255,255,0.03);
+  color: inherit;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.alg-page__aside {
+  width: 420px;
+}
+
+.alg-test {
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 8px;
+  border-radius: 6px;
+  background: rgba(0,0,0,0.15);
+}
+
+.alg-test + .alg-test { margin-top: 8px }
+
+.alg-buttons { display: flex; gap: 8px; margin-top: 8px }
+
+.alg-result-pass { color: #7ee787 }
+.alg-result-fail { color: #ffb56b }
+.alg-result-error { color: #ff8080 }

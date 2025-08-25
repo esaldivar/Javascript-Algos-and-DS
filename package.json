@@ -1,0 +1,9 @@
+{
+  "name": "javascript-algos-and-ds-root",
+  "private": true,
+  "scripts": {
+    "dev": "cd my-react-app && npm run dev",
+    "build": "cd my-react-app && npm run build",
+    "preview": "cd my-react-app && npm run preview"
+  }
+}
